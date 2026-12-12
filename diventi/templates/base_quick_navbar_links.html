@@ -28,8 +28,7 @@
                         <div class="col-sm-6">
                             <a href="{% url 'admin:ebooks_book_changelist' %}" class="dropdown-item">{% trans "books"|capfirst %}</a>
                             <a href="{% url 'admin:geminigm_gemmaistruction_changelist' %}" class="dropdown-item">{% trans "AI settings"|capfirst %}</a>
-                            <a href="{% url 'admin:packages_package_changelist' %}" class="dropdown-item">{% trans "packages"|capfirst %}</a>
-                            <a href="{% url 'admin:forum_conversation_post_changelist' %}" class="dropdown-item">{% trans "forum posts"|capfirst %}</a>
+                            <a href="{% url 'admin:packages_package_changelist' %}" class="dropdown-item">{% trans "packages"|capfirst %}</a>                            
                             <a href="{% url 'admin:landing_searchsuggestion_changelist' %}" class="dropdown-item">{% trans "search suggenstions"|capfirst %}</a>
                         </div>
                     </div>
@@ -101,20 +100,7 @@
                 </a>
           </div>
 
-          <!-- 2. Link Forum (Terracotta #ea580c) -->
-          <div class="list-group list-group-flush px-lg-4">
-                <a href="{% url 'forum:index' %}" class="list-group-item list-group-item-action" role="button">
-                    <div class="d-flex align-items-center">
-                        <span class="h5 mb-0"><i class="fa-solid fa-comments" style="color: #ea580c;"></i></span>
-                        <div class="ml-3">
-                            <h6 class="heading mb-0">{% trans 'Forum' %}</h6>
-                            <small class="text-sm">{% trans "join in our latest discussions"|capfirst %}.</small>
-                        </div>
-                    </div>
-                </a>
-          </div>
-
-          <!-- 3. Link Catalogo Giochi (Indaco Tech #4338ca) -->
+          <!-- Link Catalogo Giochi (Indaco Tech #4338ca) -->
           <div class="list-group list-group-flush px-lg-4">
                 <a href="{% url 'products:list' %}" class="list-group-item list-group-item-action" role="button">
                     <div class="d-flex align-items-center">
@@ -125,7 +111,7 @@
                         </div>
                     </div>
                 </a>
-          </div>         
+          </div>
 
           <!-- Prodotti in evidenza (Icone Neutre) -->
           {% if pinned_products_nav %}

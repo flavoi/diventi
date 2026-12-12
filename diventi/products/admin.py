@@ -60,7 +60,7 @@ class ProductFormatAdmin(DiventiTranslationAdmin, DiventiIconAdmin):
 
 
 class ProductAdmin(DiventiTranslationAdmin):
-    list_display = ['title', 'cover_primary_tag', 'cover_secondary_tag', 'published', 'unfolded', 'pinned', 'featured', 'public', 'playtest_material', 'category', 'publication_date', 'modified']    
+    list_display = ['title', 'cover_primary_tag', 'cover_secondary_tag', 'published', 'unfolded', 'pinned', 'public', 'playtest_material', 'category', 'publication_date', 'modified']    
     inlines = [
         ImagePreviewInline,
         ProductDetailInline, 
@@ -73,7 +73,7 @@ class ProductAdmin(DiventiTranslationAdmin):
             'fields': ('file',)
         }),
         (_('Management'), {
-            'fields': ('published', 'unfolded', 'pinned', 'featured', 'public', 'playtest_material')
+            'fields': ('published', 'unfolded', 'pinned', 'public', 'playtest_material')
         }),
         (_('Pricing'), {
             'fields': ('stripe_product', 'stripe_price',)

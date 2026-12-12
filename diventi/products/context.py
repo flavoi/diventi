@@ -13,6 +13,6 @@ def project_categories(request):
 def pinned_projects(request):
     pinned = cache.get('global_pinned_projects')
     if pinned is None:
-        pinned = list(Product.objects.published().hot().prefetch_basic())
+        pinned = list(Product.objects.published().pinned_list().prefetch_basic())
         cache.set('global_pinned_projects', pinned, 3600)
     return {'pinned_products_nav': pinned}

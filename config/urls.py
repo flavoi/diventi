@@ -34,8 +34,7 @@ urlpatterns += [
 ]
 
 urlpatterns += i18n_patterns(
-    path('', include('diventi.landing.urls', namespace='landing')),    
-    path(_('community/'), include(machina_urls)),
+    path('', include('diventi.landing.urls', namespace='landing')),
     path(_('control-panel/'), admin.site.urls),
     path(_('accounts/'), include('diventi.accounts.urls', namespace='accounts')),
     path(_('blog/'), include('diventi.blog.urls', namespace='blog')),    
